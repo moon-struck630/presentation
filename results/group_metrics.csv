@@ -1,0 +1,3 @@
+﻿race,n,actual_recid_rate,pred_high_rate,FPR,FNR,TPR,accuracy
+African-American,3175,0.523,0.576,0.423,0.285,0.715,0.649
+Caucasian,2103,0.391,0.331,0.22,0.496,0.504,0.672
