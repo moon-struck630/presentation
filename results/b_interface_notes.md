@@ -156,22 +156,20 @@ B 不做的事：
 
 ## 6. 联调记录
 
-A 交付后由 B 填写，作为进入正式分析的放行条件。
-
 | 检查项 | 结果 | 备注 |
 |---|---|---|
-| A 交付日期 |  |  |
-| 清洗后实际样本数 |  | 写入 b_summary.md，不引用 6,172 当本组样本数 |
-| compas_clean.csv 七列齐全 | 通过 / 未通过 |  |
-| race 含 African-American 与 Caucasian | 通过 / 未通过 |  |
-| pred_high 等于 decile_score >= 5 | 通过 / 未通过 |  |
-| actual_recid 等于 two_year_recid | 通过 / 未通过 |  |
-| group_metrics.csv 含两族行 | 通过 / 未通过 |  |
-| group_metrics.csv 的 n 与 clean 数据一致 | 通过 / 未通过 |  |
-| 术语统一为“再捕/再次被捕” | 通过 / 未通过 |  |
-| 文献数字仅作对照、未冒充本组结果 | 通过 / 未通过 |  |
+| A 交付日期 | 2026-12-19 |  |
+| 清洗后实际样本数 | 6,172 | African-American 3,175；Caucasian 2,103 |
+| compas_clean.csv 七列齐全 | 通过 | 55 列，七列均在 |
+| race 含 African-American 与 Caucasian | 通过 | 另有 Hispanic 509 / Other 343 / Asian 31 / Native American 11 |
+| pred_high 等于 decile_score >= 5 | 通过 | 不一致 0 行 |
+| actual_recid 等于 two_year_recid | 通过 | 不一致 0 行 |
+| group_metrics.csv 含两族行 | 通过 | 字段：race, n, actual_recid_rate, pred_high_rate, FPR, FNR, TPR, accuracy |
+| group_metrics.csv 的 n 与 clean 数据一致 | 通过 | 3,175 / 2,103 |
+| 术语统一为“再捕/再次被捕” | 通过 |  |
+| 文献数字仅作对照、未冒充本组结果 | 通过 | FPR 42.3%/22.0% 与 ProPublica 44.9%/23.5%、D&F 40.4%/25.4% 量级一致，口径不完全相同 |
 
-联调结论：通过 / 未通过（未通过时写明阻塞项和需 A 确认的问题）。
+联调结论：通过。
 
 ---
 

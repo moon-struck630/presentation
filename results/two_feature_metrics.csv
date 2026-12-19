@@ -1,0 +1,7 @@
+model,group,n,accuracy,FPR,FNR,TPR
+compas,overall,6172,0.661,0.303,0.383,0.617
+compas,African-American,3175,0.649,0.423,0.285,0.715
+compas,Caucasian,2103,0.672,0.22,0.496,0.504
+two_feature_lr,overall,6172,0.679,0.192,0.476,0.524
+two_feature_lr,African-American,3175,0.679,0.267,0.37,0.63
+two_feature_lr,Caucasian,2103,0.674,0.13,0.631,0.369
